@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    width: 400px;
+    margin: 60px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 9px;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.key-box {
+    display: flex;
+    gap: 5px;
+}
+
+.key-box button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+textarea {
+    width: 90%;
+    height: 50px;
+    margin-top: 5px;
+    padding: 8px;
+    resize: none;
+}
+
+
+.buttons {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.buttons button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.output {
+    background-color: #eee;
+    padding: 8px;
+    min-height: 20px;
+    word-wrap: break-word;
+}
